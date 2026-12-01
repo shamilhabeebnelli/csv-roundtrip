@@ -2,7 +2,7 @@
 
 ![N inside a CSV document motif](logo.svg)
 
-Ruby CLI | Local processing | MIT licensed
+Ruby CLI | Local processing | Fork-and-Use License (permission required to modify)d
 
 Check what changed between an original CSV and the CSV exported after editing it in a spreadsheet. The report shows positions, counts and likely conversion patterns, not the actual contents of cells.
 
@@ -71,4 +71,4 @@ The tests include strict input handling, CSV quoting and multiline cells, BOM/UT
 
 No hosted service, package-registry publication or third-party outreach is part of this project.
 
-Copyright 2026 Shamil Habeeb Nelli. Code is available under the MIT License.
+Copyright 2026 Shamil Habeeb Nelli. Code is available under the Fork-and-Use License (permission required to modify).
