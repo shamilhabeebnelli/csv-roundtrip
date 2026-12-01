@@ -2,7 +2,7 @@
 
 ![N inside a CSV document motif](logo.svg)
 
-Ruby CLI | Local processing | Fork-and-Use License (permission required to modify)d
+Ruby CLI | Local processing | Fork-and-Use License (permission required to modify)
 
 Check what changed between an original CSV and the CSV exported after editing it in a spreadsheet. The report shows positions, counts and likely conversion patterns, not the actual contents of cells.
 
